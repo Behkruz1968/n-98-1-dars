@@ -1,4 +1,4 @@
-ximport React from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 
 const HomePage: React.FC = () => {
@@ -16,7 +16,7 @@ const HomePage: React.FC = () => {
         <div className="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
           {/* Countries Section */}
           <div className="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition duration-300 border border-gray-200">
-            <div className="text-4xl mb-4">🌍</div>
+            <div className="text-4xl mb-4"></div>
             <h2 className="text-2xl font-bold text-indigo-700 mb-4">Countries</h2>
             <p className="text-gray-600 mb-6">
               Discover countries from around the world. Add, edit, and explore information 
